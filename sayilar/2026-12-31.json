@@ -1,0 +1,514 @@
+{
+ "tarih": "2026-12-31",
+ "haberler": [
+  {
+   "id": "kuba",
+   "bolum": "Dünya",
+   "yer": "Havana",
+   "baslik": "Küba: Diz çökmeyeceğiz",
+   "ozet": "ABD'nin pazartesi günü Havana'daki bir tersaneyi vurmasının ardından Küba lideri geri adım atmayacaklarını söyledi. Almanya saldırının hukuka uygun olmadığı görüşünde.",
+   "metin": [
+    "Küba Devlet Başkanı Miguel Díaz-Canel, ABD'nin 28 Aralık'ta Havana'daki bir tersaneye düzenlediği hava saldırısına çarşamba günü devlet radyosundan yanıt verdi. Díaz-Canel ülkesinin teslim olmayacağını söyledi ve Washington'ın gerekçelerini yalan diye niteledi.",
+    "ABD, hedef alınan tesiste gizlice saldırı amaçlı insansız hava aracı geliştirildiğini öne sürüyor. Díaz-Canel'e göre vurulan yerlerin bir bölümünde mutfak eşyası üretiliyordu. The Guardian bu iddianın doğrulanamadığını yazdı.",
+    "Alman hükümeti, eldeki bilgilere bakarak saldırının uluslararası hukuka uygun olduğu sonucuna varmadığını açıkladı. BM Genel Sekreteri Antonio Guterres de saldırıyı hukuk ihlali saydı. Papa 14. Leo iki ülkeyi içten bir diyaloğa çağırdı. Kolombiya ve Arjantin hükümetleri ise ABD'nin yanında yer aldı.",
+    "ABD Başkanı Donald Trump, adını vermediği Kübalı isimlerle çok iyi görüşmeler yürüttüklerini söylüyor. Bu görüşmelerin kimlerle yapıldığı açıklanmadı."
+   ],
+   "foto": {
+    "dosya": "havana-1899.jpg",
+    "alt": "Havana Limanı, suda demirli gemiler ve arkada kent",
+    "etiket": "Havana Limanı, 1899. Arşiv fotoğrafı",
+    "sahip": "Fotoğrafçısı bilinmiyor",
+    "lisans": "Public domain",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Havana_Harbor_from_a_wharf_I.jpg",
+    "hareket": {
+     "dalga": 0.56,
+     "sis": 0.5
+    },
+    "kirp": [
+     0.004,
+     0.01,
+     0.992,
+     0.85
+    ]
+   },
+   "kaynaklar": [
+    {
+     "yayin": "bbc",
+     "baslik": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+     "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko"
+    },
+    {
+     "yayin": "guardian",
+     "baslik": "Cuban president vows never to surrender as world leaders condemn Trump's airstrikes",
+     "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
+    }
+   ]
+  },
+  {
+   "id": "s-400",
+   "bolum": "Türkiye",
+   "yer": "Ankara",
+   "baslik": "S-400'ler Türkiye'den ayrıldı",
+   "ozet": "Milli Savunma Bakanlığı Rus yapımı hava savunma sistemlerinin ülkeden çıktığını duyurdu, nereye gittiklerini açıklamadı.",
+   "turkiye_siyaset": true,
+   "metin": [
+    "Milli Savunma Bakanlığı, Rusya'dan 2019'da teslim alınan S-400 hava savunma sistemlerinin artık Türkiye'de bulunmadığını açıkladı. Bakan Yaşar Güler durumu ABD'li mevkidaşı Pete Hegseth'e mektupla bildirdi. Bakanlık, ayrıntıların bugünkü haftalık basın toplantısında paylaşılacağını duyurdu.",
+    "Sistemlerin hangi ülkeye gönderildiği ise şimdilik belirsiz. Reuters geçen hafta adresin Endonezya olduğunu yazmıştı, Endonezya Savunma Bakanlığı ise böyle bir anlaşma bulunmadığını söyledi. Kremlin Sözcüsü Dmitri Peskov, sistemlerin Rusya'nın değil Türkiye'nin malı olduğunu belirtti.",
+    "ABD Dışişleri Bakanlığı kararı memnuniyetle karşıladı ve F-35 konusunda işbirliğinin önünün açılacağını bildirdi. Türkiye, S-400 alımı yüzünden 2019'da F-35 programından çıkarılmış, Aralık 2020'de de yaptırım kapsamına alınmıştı. Bu yaptırımlar resmen hâlâ sürüyor. Uçakların teslimi için ABD yasalarındaki koşulların yerine getirilmesi gerekiyor."
+   ],
+   "foto": {
+    "dosya": "s-400.jpg",
+    "alt": "Kamyon üzerinde S-400 fırlatma aracı",
+    "etiket": "S-400 fırlatma aracı, Rusya, 2022. Arşiv fotoğrafı",
+    "sahip": "Mike1979 Russia",
+    "lisans": "CC BY-SA 4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:51P6_launcher_S-400_Triumf_Army-2022_2022-08-20_2416.jpg",
+    "hareket": {
+     "sis": 0.6
+    }
+   },
+   "kaynaklar": [
+    {
+     "yayin": "bianet",
+     "baslik": "MSB: S-400 sistemleri Türkiye'den ayrıldı",
+     "url": "https://bianet.org/haber/msb-s-400-sistemleri-turkiyeden-ayrildi-326760"
+    },
+    {
+     "yayin": "bbc",
+     "baslik": "MSB: S-400 sistemleri ülkemizden ayrıldı",
+     "url": "https://www.bbc.com/turkce/articles/c64gg01pv700o"
+    },
+    {
+     "yayin": "aa",
+     "baslik": "ABD yönetimi, Türkiye'nin S-400'lere ilişkin adımını memnuniyetle karşıladıklarını açıkladı",
+     "url": "https://www.aa.com.tr/tr/dunya/abd-yonetimi-turkiye-nin-s-400lere-iliskin-adimini-memnuniyetle-karsiladiklarini-acikladi/4176252"
+    }
+   ]
+  },
+  {
+   "id": "ukrayna",
+   "bolum": "Dünya",
+   "yer": "Kiev",
+   "baslik": "Ateşkese saatler kala ağır saldırı",
+   "ozet": "Rusya ile Ukrayna yılbaşı ateşkesinden önce birbirini vurdu. Aynı gün büyük esir takasının son aşaması başladı.",
+   "metin": [
+    "Rusya, salıyı çarşambaya bağlayan gece Ukrayna'ya 50'den fazla füze ve yaklaşık 350 insansız hava aracıyla saldırdı. Ukrayna Devlet Başkanı Volodimir Zelenskiy, hedefin enerji, ısınma ve su altyapısı olduğunu söyledi. The Guardian'ın aktardığı ilk bilgilere göre ülke genelinde sekiz kişi öldü.",
+    "Rus yetkililer, Kursk bölgesindeki Lgov kasabasında bir Ukrayna saldırısında 15 kişinin öldüğünü, 40 kişinin yaralandığını bildirdi. Ukrayna bu konuda açıklama yapmadı.",
+    "Saldırılar, çarşamba gecesi yerel saatle 23.00'te başlaması planlanan 48 saatlik ateşkesin hemen öncesine denk geldi. Üçüncü kısa ateşkesin 6-7 Ocak'ta, Ortodoks Noeli'nde uygulanması bekleniyor.",
+    "Taraflar aynı gün Belarus'ta 350'şer savaş esirini serbest bıraktı. Takasın perşembe günü sürmesi ve iki günde toplam 1.400 kişinin ülkesine dönmesi öngörülüyor. Ukrayna, ocakta bin esirin daha değişileceğini açıkladı. Kremlin'e göre yeni barış görüşmeleri ocak ayında Abu Dabi'de yapılabilir."
+   ],
+   "foto": {
+    "dosya": "kiev.jpg",
+    "alt": "Kar altında Kiev Ayasofya Katedrali",
+    "etiket": "Kiev Ayasofya Katedrali, 2016. Arşiv fotoğrafı",
+    "sahip": "Rbrechko",
+    "lisans": "CC BY-SA 4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:80-391-9014_Kyiv_Sofia_2_RB_24.jpg",
+    "hareket": {
+     "kar": 1
+    }
+   },
+   "kaynaklar": [
+    {
+     "yayin": "bbc",
+     "baslik": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo"
+    },
+    {
+     "yayin": "guardian",
+     "baslik": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
+     "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+    },
+    {
+     "yayin": "france24",
+     "baslik": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
+     "url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire"
+    }
+   ]
+  },
+  {
+   "id": "satranc",
+   "bolum": "Spor",
+   "yer": "İstanbul",
+   "baslik": "18 yaşında dünya ikincisi",
+   "ozet": "Ediz Gürel, İstanbul'daki Dünya Yıldırım Satranç Şampiyonası'nda finale çıktı, Magnus Carlsen'e yenilerek gümüş madalya aldı.",
+   "metin": [
+    "Büyükusta Ediz Gürel, İstanbul'da düzenlenen 2026 Dünya Yıldırım Satranç Şampiyonası'nı ikinci sırada bitirdi. 18 yaşındaki sporcu finalde Norveçli Magnus Carlsen'e 2,5-0,5 yenildi.",
+    "Gürel turnuvaya 45 numaralı seri başı olarak girmişti. Yarı finalde ABD'li Hans Niemann'ı eledi. Niemann ile Çinli Yu Yangyi üçüncülüğü paylaştı. Gençlik ve Spor Bakanı Osman Aşkın Bak, bir Türk satranççının bu şampiyonada ilk kez final oynadığını söyledi.",
+    "Maçtan sonra konuşan Gürel, finalde iyi konumlar yakaladığını ama basit hatalar yüzünden kaybettiğini anlattı. Türkiye'de 12-13 yaşlarında çok güçlü oyuncular yetiştiğini, ileride bir dünya şampiyonu çıkacağına inandığını da ekledi.",
+    "Kadınlar kategorisinde şampiyonluğu Çinli Zhu Jiner kazandı, İngiliz Bodhana Sivanandan ikinci oldu. Yıldırım satranç, oyunculara maç başına yalnızca birkaç dakika düşünme süresi tanınan bir tür."
+   ],
+   "foto": {
+    "dosya": "satranc-saati.jpg",
+    "alt": "İki kadranlı ahşap satranç saati",
+    "etiket": "Satranç saati. Arşiv fotoğrafı",
+    "sahip": "Thomas Depenbusch",
+    "lisans": "CC BY 2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Chess_clock.jpg",
+    "hareket": {
+     "isik": 1
+    }
+   },
+   "kaynaklar": [
+    {
+     "yayin": "aa",
+     "baslik": "2026 Dünya Yıldırım Satranç Şampiyonası'nda milli satranççı Ediz Gürel ikinci oldu",
+     "url": "https://www.aa.com.tr/tr/spor/2026-dunya-yildirim-satranc-sampiyonasinda-milli-satrancci-ediz-gurel-ikinci-oldu/4176194"
+    },
+    {
+     "yayin": "evrensel",
+     "baslik": "Milli satranççı Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda ikinci oldu",
+     "url": "https://www.evrensel.net/haber/6016277/milli-satrancci-ediz-gurel-dunya-yildirim-satranc-sampiyonasi-nda-ikinci-oldu"
+    },
+    {
+     "yayin": "cumhuriyet",
+     "baslik": "Büyükusta unvanlı Ediz Gürel dünya ikincisi!",
+     "url": "https://www.cumhuriyet.com.tr/spor/buyukusta-unvanli-ediz-gurel-dunya-ikincisi-2569410"
+    }
+   ]
+  },
+  {
+   "id": "kaliforniya",
+   "bolum": "Dünya",
+   "yer": "San Francisco",
+   "baslik": "Fırtına Kaliforniya'yı sular altında bıraktı",
+   "ozet": "San Francisco çevresinde sokakları su bastı, Yosemite Milli Parkı cumaya kadar kapatıldı.",
+   "metin": [
+    "ABD'nin Kaliforniya eyaletinin kuzeyi iki gündür şiddetli yağış altında. San Anselmo'da bazı sokaklarda su yaklaşık bir metreye yükseldi, mahsur kalanlar kurtarıldı. Santa Cruz ve Monterey ilçelerinin bir bölümü için tahliye emri çıkarıldı. Binlerce ev ve işyeri elektriksiz kaldı. Ağır yaralanma bildirilmedi.",
+    "Meteoroloji uzmanı Dylan Flynn, San Francisco havalimanında kayıtların en yağışlı saatinin ölçüldüğünü söyledi. Yosemite Milli Parkı, 20-30 santimetre yağmur beklentisiyle cuma sabahına kadar ziyarete kapandı.",
+    "Fırtınanın yılbaşı gecesi güneye inmesi bekleniyor. Ulusal Hava Servisi, Los Angeles çevresinde açık hava planı olanlara programlarını değiştirmelerini ya da iptal etmelerini önerdi. Pasadena'daki geleneksel Gül Geçidi'nin yapılıp yapılmayacağı da belirsiz.",
+    "Eyalet yönetimi, yerel ekiplere destek için 1.100'den fazla personel ve 30 arama kurtarma ekibi görevlendirdi. Dağlık bölgelerde yoğun kar nedeniyle bazı yerleşimlere bir hafta kadar ulaşılamayabilir."
+   ],
+   "foto": {
+    "dosya": "yosemite.jpg",
+    "alt": "Karla kaplı Yosemite Vadisi",
+    "etiket": "Kış fırtınasında Yosemite Vadisi, 1850-1930 arası. Arşiv fotoğrafı",
+    "sahip": "George Fiske",
+    "lisans": "Public domain",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Snow_coats_Yosemite_Valley_in_Yosemite_National_Park,_California,_during_a_winter_storm,_1850-1930_(CHS-1202).jpg",
+    "hareket": {
+     "kar": 1,
+     "sis": 0.7
+    },
+    "kirp": [
+     0.045,
+     0.05,
+     0.9,
+     0.88
+    ]
+   },
+   "kaynaklar": [
+    {
+     "yayin": "guardian",
+     "baslik": "Huge storm slams California, flooding towns and prompting Yosemite to close",
+     "url": "https://www.theguardian.com/us-news/2026/dec/30/california-flooding-storms-yosemite"
+    },
+    {
+     "yayin": "bbc",
+     "baslik": "California reels from another winter storm as New Year's parade faces uncertainty",
+     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo"
+    }
+   ]
+  },
+  {
+   "id": "uzay-istasyonu",
+   "bolum": "Bilim",
+   "yer": "Yörünge",
+   "baslik": "Uzay istasyonunun soğutması onarıldı",
+   "ozet": "İki astronot 6 saat 27 dakika istasyonun dışında çalıştı, arızalı pompanın yerine yedeğini bağladı.",
+   "metin": [
+    "Uluslararası Uzay İstasyonu'nun 21 Aralık'ta devre dışı kalan soğutma hattı yeniden çalışıyor. NASA astronotu Anil Menon ile Kanada Uzay Ajansı'ndan Joshua Kutryk, salı günü 6 saat 27 dakika süren uzay yürüyüşünde yedek pompanın son bağlantılarını yaptı.",
+    "İkili dört sıvı hattını bağladı. Pazar günü yerinden söktükleri arızalı pompayı da istasyonun dışındaki bir depolama platformuna taşıdı. Yerdeki kontrol ekipleri ardından yeni pompayı uzaktan devreye aldı ve sorunsuz çalıştırdı.",
+    "İstasyonun dışında iki soğutma hattı bulunuyor. Bu hatlar elektronik cihazların ürettiği ısıyı uzaya atıyor. Biri durunca hayati olmayan bazı sistemler ve bilimsel deney düzenekleri önlem olarak kapatılmıştı. NASA bunları önümüzdeki günlerde sırayla açacak.",
+    "Bu görev, istasyonun yapımı ve bakımı için gerçekleştirilen 289. uzay yürüyüşü oldu. Menon sekizinci, Kutryk ise beşinci kez istasyonun dışına çıktı."
+   ],
+   "foto": {
+    "dosya": "uzay-yuruyusu.jpg",
+    "alt": "Dünya'nın üzerinde uzay yürüyüşü yapan iki astronot",
+    "etiket": "STS-116 görevinde uzay yürüyüşü, 2006. Arşiv fotoğrafı",
+    "sahip": "NASA",
+    "lisans": "Public domain",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:STS-116_spacewalk_1.jpg",
+    "hareket": {
+     "suzul": 1
+    }
+   },
+   "kaynaklar": [
+    {
+     "yayin": "nasa",
+     "baslik": "Astronauts Complete Spacewalk, Restore Station Cooling Functionality",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/"
+    },
+    {
+     "yayin": "euronews",
+     "baslik": "Astronotlar uzay yürüyüşünde ISS'nin soğutma sistemini onarmayı başardı",
+     "url": "https://tr.euronews.com/2026/12/30/astronotlar-uzay-yuruyusunde-issnin-sogutma-sistemini-onardi"
+    }
+   ]
+  },
+  {
+   "id": "kar",
+   "bolum": "Türkiye",
+   "yer": "Kars",
+   "baslik": "Doğuda kar okulları kapattı",
+   "ozet": "Kars'ta bütün okullar, dört ilde bazı ilçelerdeki okullar bugün tatil. Kars'ta 52 köyün yolu kapandı.",
+   "metin": [
+    "Doğu ve Güneydoğu'da kar yağışı nedeniyle beş ilde eğitime bir günlük ara verildi. Kars'ta karar il genelindeki resmi ve özel bütün okulları kapsıyor. Ağrı, Muş, Hakkari ve Şırnak'ta da okulların tatil edildiği yerler var.",
+    "Hakkari'de il merkezi ile Yüksekova'da okullar bugün kapalı. Çukurca'da ise yalnızca taşımalı eğitim durdu. Şırnak'ın Beytüşşebap ilçesinde yoğun kar ve buzlanma yüzünden bütün okullar tatil edildi.",
+    "Kars'ta tipi, kırsal kesimde ulaşımı kesti. Kent genelinde 52 köy yolu kapandı, İl Özel İdaresi ekipleri iş makineleriyle yolları açmaya çalışıyor.",
+    "Kars ve Hakkari'de kamuda çalışan hamile, engelli ve kronik hastalığı olan personel bugün idari izinli sayılacak. Küçük çocuğu olan bazı çalışanlar da izin kapsamında. Hakkari Valiliği buzlanma, don ve tipi uyarısı yaptı."
+   ],
+   "foto": {
+    "dosya": "kars-kalesi.jpg",
+    "alt": "Kars Çayı kıyısından Kars Kalesi",
+    "etiket": "Kars Kalesi ve Kars Çayı, 1914. Arşiv fotoğrafı",
+    "sahip": "Fotoğrafçısı bilinmiyor",
+    "lisans": "Public domain",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Kars_Citadel_reflected_in_the_Kars_River_(1914-1916)_-_Gomel_Palace_Museum.jpg",
+    "hareket": {
+     "kar": 1,
+     "dalga": 0.5
+    },
+    "kirp": [
+     0.01,
+     0.02,
+     0.98,
+     0.95
+    ]
+   },
+   "kaynaklar": [
+    {
+     "yayin": "trt",
+     "baslik": "5 ilde eğitime kar engeli",
+     "url": "https://www.trthaber.com/haber/turkiye/5-ilde-egitime-kar-engeli-968507.html"
+    },
+    {
+     "yayin": "cumhuriyet",
+     "baslik": "Kars'ta eğitime 1 gün ara verildi",
+     "url": "https://www.cumhuriyet.com.tr/turkiye/kars-ta-egitime-1-gun-ara-verildi-2569412"
+    },
+    {
+     "yayin": "sozcu",
+     "baslik": "Kars'ta ulaşım felç oldu: 52 köy yolu kapandı",
+     "url": "https://www.sozcu.com.tr/kars-ta-ulasim-felc-oldu-52-koy-yolu-kapandi-p395012"
+    }
+   ]
+  },
+  {
+   "id": "yilbasi-metro",
+   "bolum": "Türkiye",
+   "yer": "İstanbul",
+   "baslik": "Metro bu gece sabaha kadar açık",
+   "ozet": "İstanbul'da dokuz metro hattı yılbaşı gecesi kesintisiz çalışacak, bazı tramvay durakları 23.59'da kapanacak.",
+   "metin": [
+    "İstanbul'da 31 Aralık'ı 1 Ocak'a bağlayan gece dokuz metro hattında seferler sabaha kadar sürecek. Metro İstanbul'un duyurduğu hatlar M1A, M1B, M2, M3, M4, M5, M6, M8 ve M9.",
+    "Tramvaylarda ise kısıtlama var. T1 hattının Kabataş ile Beyazıt arasındaki bölümünde, T5 hattının da Eminönü ile Küçükpazar arasında saat 23.59'dan sonra tramvay çalışmayacak. Kadıköy-Moda tramvayının yolcularını elektrikli otobüsler taşıyacak.",
+    "Topkapı-Mescid-i Selam tramvayı ile Taksim-Kabataş füniküleri seferlerini sürdürecek. Hisarüstü-Aşiyan füniküleri normal saatinden sonra da çalışacak ve gece 02.00'ye kadar açık kalacak.",
+    "Kişiselleştirilmiş İstanbulkart sahipleri 1 Ocak'ta toplu taşımayı ücretsiz kullanabilecek. Kutlamalar nedeniyle Kadıköy, Fatih ve Beyoğlu gibi ilçelerde bazı cadde ve sokaklar da araç trafiğine kapatılacak. Kapanma saatleri ilçeye göre değişiyor."
+   ],
+   "foto": {
+    "dosya": "metro-m4.jpg",
+    "alt": "Kadıköy metro istasyonu peronu ve bekleyen tren",
+    "etiket": "M4 hattı, Kadıköy istasyonu, 2024. Arşiv fotoğrafı",
+    "sahip": "YG01",
+    "lisans": "CC BY 4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:M4_Kad%C4%B1k%C3%B6y_metro_station_platform.IMG_1697.jpg",
+    "hareket": {
+     "suzul": 1,
+     "isik": 0.6
+    },
+    "kirp": [
+     0,
+     0.16,
+     1,
+     0.6
+    ]
+   },
+   "kaynaklar": [
+    {
+     "yayin": "hurriyet",
+     "baslik": "İstanbul için ulaşımda yılbaşı kararı... Metro kesintisiz, toplu ulaşım ücretsiz",
+     "url": "https://www.hurriyet.com.tr/gundem/istanbul-icin-ulasimda-yilbasi-karari-metro-kesintisiz-toplu-ulasim-ucretsiz-43432462"
+    },
+    {
+     "yayin": "trt",
+     "baslik": "İstanbul'da metro seferlerine yılbaşı düzenlemesi",
+     "url": "https://www.trthaber.com/haber/turkiye/istanbulda-metro-seferlerine-yilbasi-duzenlemesi-968506.html"
+    },
+    {
+     "yayin": "cumhuriyet",
+     "baslik": "31 Aralık - 1 Ocak İstanbul'da hangi yollar kapatılacak?",
+     "url": "https://www.cumhuriyet.com.tr/yasam/31-aralik-1-ocak-istanbul-da-hangi-yollar-kapatilacak-yilbasinda-istanbul-da-kapali-olan-yollar-2569352"
+    }
+   ]
+  },
+  {
+   "id": "gerceklik",
+   "bolum": "Kültür",
+   "yer": "Ankara",
+   "baslik": "Yılın kelimesi: gerçeklik",
+   "ozet": "Türk Dil Kurumu'nun halk oylamasında 317 binden fazla oy kullanıldı.",
+   "metin": [
+    "Türk Dil Kurumu, 2026'nın kelimesini “gerçeklik” olarak açıkladı. Kurum bu seçimi her yıl Ankara Üniversitesi'ndeki iletişim araştırmaları merkeziyle birlikte yapıyor.",
+    "Önce halktan öneri toplandı, ardından bir kurul adayları beşe indirdi. Erdem, gerçeklik, güven, merhamet ve umut arasından yapılan internet oylamasında 317 binden fazla oy kullanıldı ve en çok oyu gerçeklik aldı. Kurumun seçimi 2025'te “dijital vicdan”, 2024'te “kalabalık yalnızlık” olmuştu.",
+    "TDK gerekçesinde yapay zekâya değindi. Kuruma göre bir görüntünün inandırıcı olması, gerçek bir olayı gösterdiği anlamına gelmiyor.",
+    "Yurt dışındaki sözlükler de seçimlerini yaptı. Oxford, yapay zekâyla üretilen propaganda içerikleri için kullanılan “slopaganda” sözcüğünü seçti. Cambridge Dictionary insan anlamına gelen “human” dedi. Merriam-Webster'ın tercihi, kendi başına eyleme geçme gücünü anlatan “agency” oldu. Dictionary.com ise “maxxing” sözcüğünü öne çıkardı."
+   ],
+   "foto": {
+    "dosya": "sozluk-arsivi.jpg",
+    "alt": "Küçük çekmecelerden oluşan sözlük fişi dolabı",
+    "etiket": "Goethe Sözlüğü'nün fiş arşivi, Tübingen, 2020. Arşiv fotoğrafı",
+    "sahip": "Hersilie13",
+    "lisans": "CC BY-SA 4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Belegarchiv_Goethe-W%C3%B6rterbuchs.jpg",
+    "hareket": {
+     "isik": 1,
+     "suzul": 0.5
+    },
+    "kirp": [
+     0.19,
+     0.13,
+     0.7,
+     0.8
+    ]
+   },
+   "kaynaklar": [
+    {
+     "yayin": "bbc",
+     "baslik": "Türk Dil Kurumu 'yılın kelimesini' duyurdu: Gerçeklik",
+     "url": "https://www.bbc.com/turkce/articles/cmwyyd553k3yo"
+    },
+    {
+     "yayin": "sozcu",
+     "baslik": "317 bini aşkın oy kullanıldı: 2026 yılının kelimesi \"gerçeklik\" oldu",
+     "url": "https://www.sozcu.com.tr/317-bini-askin-oy-kullanildi-2026-yilinin-kelimesi-gerceklik-oldu-p394917"
+    }
+   ]
+  },
+  {
+   "id": "nufus",
+   "bolum": "Bilim",
+   "yer": "",
+   "baslik": "Yeni yıla 8,34 milyar kişi giriyoruz",
+   "ozet": "Dünya nüfusu artmayı sürdürüyor ama hız düşüyor. Avrupa Birliği'nde ölümler doğumları geçti.",
+   "metin": [
+    "Alman Dünya Nüfusu Vakfı'nın çarşamba günü yayımladığı rapora göre dünya, 2027'ye yaklaşık 8 milyar 340 milyon kişiyle giriyor. Nüfus büyüyor ama artış eskisi kadar hızlı değil.",
+    "Bölgeler arasındaki fark büyük. Avrupa Birliği'nde ölenlerin sayısı doğanlardan fazla ve doğal artış hızı eksi yüzde 0,3. Sahra Altı Afrika'da ise bu oran yüzde 2,5 ile dünyanın en yükseği.",
+    "Afrika'da da tablo ülkeden ülkeye değişiyor. Malavi'de kadın başına düşen çocuk sayısı, ölçümlerin başladığı dönemden bu yana 2,6 azaldı. Kamerun'da aynı sayı yerinde sayıyor.",
+    "Rapor, doğum kontrol yöntemlerine erişimin etkisine dikkat çekiyor. Etiyopya'da modern yöntemleri kullanan kadınların oranı 2000'den beri yaklaşık beş katına çıktı. Kadın başına çocuk sayısı aynı dönemde 5,5'ten 4'e indi. Vakıf, birçok kadının bu konuda hâlâ kendi kararını veremediğini belirtiyor."
+   ],
+   "foto": null,
+   "kaynaklar": [
+    {
+     "yayin": "dw",
+     "baslik": "Dünya 2027'ye 8,34 milyar kişiyle giriyor",
+     "url": "https://www.dw.com/tr/dünya-2027-ye-8-34-milyar-kişiyle-giriyor/a-80321762"
+    },
+    {
+     "yayin": "trt",
+     "baslik": "Dünya nüfusunun yeni yıla yaklaşık 8,34 milyarla girmesi bekleniyor",
+     "url": "https://www.trthaber.com/haber/dunya/dunya-nufusunun-yeni-yila-yaklasik-834-milyarla-girmesi-bekleniyor-968487.html"
+    }
+   ]
+  },
+  {
+   "id": "bddk",
+   "bolum": "Ekonomi",
+   "yer": "Ankara",
+   "baslik": "Banka kredilerinde sınırlar yükseldi",
+   "ozet": "Gayrimenkulde iki ayrı değerleme raporu zorunluluğu 30 milyon liradan başlayacak. Karar yarın yürürlüğe giriyor.",
+   "metin": [
+    "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), bankaların gayrimenkul değerleme ve kredi işlemlerinde uyguladığı parasal eşikleri artırdı. Yeni rakamlar 1 Ocak 2027'de geçerli olacak.",
+    "Bir gayrimenkul için iki ayrı değerleme raporu istenmesini gerektiren sınır 10 milyon liradan 30 milyon liraya çıktı. İki rapor arasındaki fark yüzde 20'yi aşarsa üçüncü rapor istenecek. Bu oran bugüne kadar yüzde 10'du.",
+    "Şirketleri ilgilendiren iki değişiklik daha var. Bankacılık sektörüne toplam borcu 600 milyon lirayı bulan şirketler, kredi başvurusunda bağımsız denetimden geçmiş mali tablolarını sunacak. Önceki sınır 200 milyon liraydı. Kredi derecelendirme notu alma zorunluluğu ise 750 milyon lira yerine 2 milyar liradan başlayacak.",
+    "Kurul ayrı bir karar almazsa eşikler sonraki yıllarda yeniden değerleme oranı kadar artacak. Hesaplanan tutarlar milyon liranın tam katlarına aşağı yuvarlanacak."
+   ],
+   "foto": {
+    "dosya": "levent-sis.jpg",
+    "alt": "Sisin içinden yükselen Levent gökdelenleri",
+    "etiket": "Sis altında Levent, İstanbul, 2008. Arşiv fotoğrafı",
+    "sahip": "John Walker",
+    "lisans": "CC BY 2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Fog-over-istanbul-skyscrapers.jpg",
+    "hareket": {
+     "sis": 1
+    }
+   },
+   "kaynaklar": [
+    {
+     "yayin": "aa",
+     "baslik": "BDDK, bankaların değerleme ve kredi işlemlerindeki parasal sınırları yükseltti",
+     "url": "https://www.aa.com.tr/tr/ekonomi/bddk-bankalarin-degerleme-ve-kredi-islemlerindeki-parasal-sinirlari-yukseltti/4176191"
+    },
+    {
+     "yayin": "evrensel",
+     "baslik": "BDDK gayrimenkul değerleme ve kredi işlemlerinde sınırları yükseltti",
+     "url": "https://www.evrensel.net/haber/6016280/bddk-gayrimenkul-degerleme-ve-kredi-islemlerinde-sinirlari-yukseltti"
+    }
+   ]
+  },
+  {
+   "id": "dune",
+   "bolum": "Kültür",
+   "yer": "Pekin",
+   "baslik": "Dune Çin'de gösterime giriyor",
+   "ozet": "Galası iptal edilen filmin son bölümü bugün Çin sinemalarında.",
+   "metin": [
+    "Dune serisinin üçüncü ve son filmi, Çin'deki galasının iptal edilmesine rağmen bugün ülkede gösterime giriyor. Film, resmi gösterim takviminde yer aldı ve biletleri satışa çıktı.",
+    "Gala 21 Aralık'ta yönetmen Denis Villeneuve'ün katılımıyla yapılacaktı. İptal, kostüm tasarımcısı Jacqueline West'in bir dergiye verdiği röportajın ardından geldi. West, Timothée Chalamet'nin giydiği bir cüppede Dalay Lama'nın kıyafetinden esinlendiğini söylemişti. Pekin, sürgündeki Tibetli dini lideri ayrılıkçı sayıyor.",
+    "Çinli yetkililer iptalin nedenini açıklamadı. Dışişleri Bakanlığı sözcüsü konu sorulduğunda Dalay Lama'yı eleştiren sözler söyledi, filmle ilgili bir gerekçe vermedi.",
+    "Çin her yıl az sayıda yabancı filme gösterim izni veriyor. İlk Dune filmi 2021'de ülkede 39,5 milyon dolar, 2024'teki ikinci film 49 milyon dolar hasılat yaptı. Seri, Frank Herbert'in bilimkurgu romanlarından uyarlandı."
+   ],
+   "foto": null,
+   "kaynaklar": [
+    {
+     "yayin": "bbc",
+     "baslik": "New Dune film to be released in China despite cancellation of premiere",
+     "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo"
+    },
+    {
+     "yayin": "guardian",
+     "baslik": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
+     "url": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks"
+    }
+   ]
+  }
+ ],
+ "hava": [
+  {
+   "sehir": "İstanbul",
+   "durum": "Kapalı",
+   "simge": "bulut",
+   "en_yuksek": 12,
+   "en_dusuk": 5
+  },
+  {
+   "sehir": "Ankara",
+   "durum": "Parçalı bulutlu",
+   "simge": "parcali",
+   "en_yuksek": 5,
+   "en_dusuk": -3
+  },
+  {
+   "sehir": "İzmir",
+   "durum": "Parçalı bulutlu",
+   "simge": "parcali",
+   "en_yuksek": 14,
+   "en_dusuk": 2
+  },
+  {
+   "sehir": "Antalya",
+   "durum": "Parçalı bulutlu",
+   "simge": "parcali",
+   "en_yuksek": 17,
+   "en_dusuk": 6
+  },
+  {
+   "sehir": "Trabzon",
+   "durum": "Sağanak",
+   "simge": "yagmur",
+   "en_yuksek": 9,
+   "en_dusuk": 4
+  }
+ ]
+}

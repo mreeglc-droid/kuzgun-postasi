@@ -1,0 +1,13 @@
+{
+ "ad": "Kuzgun Postası",
+ "ilk_sayi": "2026-12-31",
+ "hata_eposta": "",
+ "goatcounter": "",
+ "sehirler": [
+  {"ad":"İstanbul","enlem":41.01,"boylam":28.95},
+  {"ad":"Ankara","enlem":39.93,"boylam":32.86},
+  {"ad":"İzmir","enlem":38.42,"boylam":27.14},
+  {"ad":"Antalya","enlem":36.90,"boylam":30.70},
+  {"ad":"Trabzon","enlem":41.00,"boylam":39.72}
+ ]
+}

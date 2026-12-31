@@ -1,0 +1,20 @@
+{
+ "aciklama": "Bir haber, 'grup' değeri farklı en az iki yayında geçmeli. Türkiye siyasetinde iki kaynağın 'kume' değeri de farklı olmalı.",
+ "yayinlar": [
+  {"id":"aa","ad":"Anadolu Ajansı","grup":"kamu","kume":"kamu ve hükümete yakın","rss":["https://www.aa.com.tr/tr/rss/default?cat=guncel"]},
+  {"id":"trt","ad":"TRT Haber","grup":"kamu","kume":"kamu ve hükümete yakın","rss":["https://www.trthaber.com/sondakika.rss"]},
+  {"id":"hurriyet","ad":"Hürriyet","grup":"hurriyet","kume":"kamu ve hükümete yakın","rss":["https://www.hurriyet.com.tr/rss/gundem"]},
+  {"id":"cumhuriyet","ad":"Cumhuriyet","grup":"cumhuriyet","kume":"muhalif ve bağımsız","rss":["https://www.cumhuriyet.com.tr/rss/son_dakika.xml"]},
+  {"id":"sozcu","ad":"Sözcü","grup":"sozcu","kume":"muhalif ve bağımsız","rss":["https://www.sozcu.com.tr/feeds-rss-category-gundem"]},
+  {"id":"evrensel","ad":"Evrensel","grup":"evrensel","kume":"muhalif ve bağımsız","rss":["https://www.evrensel.net/rss/haber.xml"]},
+  {"id":"bianet","ad":"Bianet","grup":"bianet","kume":"muhalif ve bağımsız","rss":["https://bianet.org/rss/bianet"]},
+  {"id":"bbc","ad":"BBC","grup":"bbc","kume":"uluslararası","rss":["https://feeds.bbci.co.uk/turkce/rss.xml","https://feeds.bbci.co.uk/news/world/rss.xml","https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"]},
+  {"id":"dw","ad":"Deutsche Welle","grup":"dw","kume":"uluslararası","rss":["https://rss.dw.com/rdf/rss-tur-all","https://rss.dw.com/rdf/rss-en-world"]},
+  {"id":"euronews","ad":"Euronews","grup":"euronews","kume":"uluslararası","rss":["https://tr.euronews.com/rss"]},
+  {"id":"guardian","ad":"The Guardian","grup":"guardian","kume":"uluslararası","rss":["https://www.theguardian.com/world/rss","https://www.theguardian.com/science/rss","https://www.theguardian.com/culture/rss"]},
+  {"id":"aljazeera","ad":"Al Jazeera","grup":"aljazeera","kume":"uluslararası","rss":["https://www.aljazeera.com/xml/rss/all.xml"]},
+  {"id":"france24","ad":"France 24","grup":"france24","kume":"uluslararası","rss":["https://www.france24.com/en/rss"]},
+  {"id":"npr","ad":"NPR","grup":"npr","kume":"uluslararası","rss":["https://feeds.npr.org/1004/rss.xml"]},
+  {"id":"nasa","ad":"NASA","grup":"nasa","kume":"kurum","rss":["https://www.nasa.gov/feed/","https://www.nasa.gov/blogs/spacestation/feed/"]}
+ ]
+}
