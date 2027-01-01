@@ -459,5 +459,46 @@
   "koken": "Arapça taḳvīm",
   "anlam": "Günleri ve ayları sırasıyla gösteren, tarih bakmaya yarayan çizelge ya da küçük defter.",
   "ornek": "Mutfaktaki duvara yeni yılın takvimini astık."
+ },
+ "hava": [
+  {
+   "sehir": "İstanbul",
+   "durum": "Kapalı",
+   "simge": "bulut",
+   "en_yuksek": 14,
+   "en_dusuk": 7
+  },
+  {
+   "sehir": "Ankara",
+   "durum": "Kapalı",
+   "simge": "bulut",
+   "en_yuksek": 7,
+   "en_dusuk": -3
+  },
+  {
+   "sehir": "İzmir",
+   "durum": "Kapalı",
+   "simge": "bulut",
+   "en_yuksek": 16,
+   "en_dusuk": 2
+  },
+  {
+   "sehir": "Antalya",
+   "durum": "Parçalı bulutlu",
+   "simge": "parcali",
+   "en_yuksek": 16,
+   "en_dusuk": 7
+  },
+  {
+   "sehir": "Trabzon",
+   "durum": "Kapalı",
+   "simge": "bulut",
+   "en_yuksek": 10,
+   "en_dusuk": 3
+  }
+ ],
+ "hava_kaynagi": {
+  "ad": "Open-Meteo",
+  "url": "https://open-meteo.com/"
  }
 }

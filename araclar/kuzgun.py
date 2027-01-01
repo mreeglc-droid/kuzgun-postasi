@@ -164,23 +164,55 @@ def indir(dosya, kisa, en="1280"):
 
 
 # ---------------------------------------------------------------- hava
-def hava(gun):
-    ay = oku_json(KOK / "ayarlar.json")["sehirler"]
-    q = urllib.parse.urlencode({"latitude": ",".join(str(s["enlem"]) for s in ay), "longitude": ",".join(str(s["boylam"]) for s in ay),
+def open_meteo(gun, sehirler):
+    q = urllib.parse.urlencode({"latitude": ",".join(str(s["enlem"]) for s in sehirler), "longitude": ",".join(str(s["boylam"]) for s in sehirler),
                                 "daily": "weather_code,temperature_2m_max,temperature_2m_min", "timezone": "Europe/Istanbul",
                                 "start_date": gun, "end_date": gun})
-    c = json.loads(getir("https://api.open-meteo.com/v1/forecast?" + q))
     def tur(k):
         for sinir, ad, simge in ((0, "Açık", "gunes"), (2, "Parçalı bulutlu", "parcali"), (3, "Kapalı", "bulut"), (48, "Sisli", "sis"),
                                  (67, "Yağmurlu", "yagmur"), (77, "Karlı", "kar"), (82, "Sağanak", "yagmur"), (86, "Kar sağanağı", "kar"), (99, "Fırtınalı", "firtina")):
             if k <= sinir:
                 return ad, simge
-    yol = SAYILAR / f"{gun}.json"
+    for d in json.loads(getir("https://api.open-meteo.com/v1/forecast?" + q)):
+        g = d["daily"]
+        yield *tur(g["weather_code"][0]), g["temperature_2m_max"][0], g["temperature_2m_min"][0]
+
+
+def met_norway(gun, sehirler):
+    """Yedek: Open-Meteo ortak bulut adreslerini geri çevirebiliyor. Tahmin o saatten başlar, bu yüzden yalnızca sabah kullanılır."""
+    turler = (("thunder", "Fırtınalı", "firtina"), ("snowshowers", "Kar sağanağı", "kar"), ("snow", "Karlı", "kar"), ("sleet", "Sulu kar", "kar"),
+              ("rainshowers", "Sağanak", "yagmur"), ("rain", "Yağmurlu", "yagmur"), ("fog", "Sisli", "sis"),
+              ("partlycloudy", "Parçalı bulutlu", "parcali"), ("cloudy", "Kapalı", "bulut"), ("fair", "Az bulutlu", "parcali"), ("clearsky", "Açık", "gunes"))
+    for a in sehirler:
+        c = json.loads(getir(f"https://api.met.no/weatherapi/locationforecast/2.0/compact?lat={a['enlem']}&lon={a['boylam']}"))
+        saatler = {}
+        for t in c["properties"]["timeseries"]:
+            z = zaman(t["time"]).astimezone(timezone(timedelta(hours=3)))
+            if z.date().isoformat() == gun:
+                saatler[z.hour] = t["data"]
+        if 9 not in saatler:
+            raise RuntimeError("MET Norway tahmini günün sabahını kapsamıyor")
+        kod = saatler[9]["next_12_hours"]["summary"]["symbol_code"]
+        isi = [d["instant"]["details"]["air_temperature"] for d in saatler.values()]
+        yield *next((ad, simge) for parca, ad, simge in turler if parca in kod), max(isi), min(isi)
+
+
+def hava(gun):
+    sehirler, yol = oku_json(KOK / "ayarlar.json")["sehirler"], SAYILAR / f"{gun}.json"
+    for ad, url, kaynak in (("Open-Meteo", "https://open-meteo.com/", open_meteo), ("MET Norway", "https://www.met.no/en", met_norway)):
+        try:
+            satirlar = list(kaynak(gun, sehirler))
+            break
+        except Exception as h:
+            print(f"{ad}: HATA {h!r}"[:160])
+    else:
+        sys.exit("Hava tahmini alınamadı")
     s = oku_json(yol)
-    s["hava"] = [{"sehir": a["ad"], "durum": tur(d["daily"]["weather_code"][0])[0], "simge": tur(d["daily"]["weather_code"][0])[1],
-                  "en_yuksek": round(d["daily"]["temperature_2m_max"][0]), "en_dusuk": round(d["daily"]["temperature_2m_min"][0])} for a, d in zip(ay, c)]
+    s["hava"] = [{"sehir": a["ad"], "durum": durum, "simge": simge, "en_yuksek": round(ust), "en_dusuk": round(alt)}
+                 for a, (durum, simge, ust, alt) in zip(sehirler, satirlar)]
+    s["hava_kaynagi"] = {"ad": ad, "url": url}
     yaz(yol, s)
-    for h in s["hava"]:
+    for h in s["hava"] + [s["hava_kaynagi"]]:
         print(h)
 
 

@@ -130,7 +130,8 @@ def hava_kutusu(s):
         return ""
     sira = "".join(f'<li><svg viewBox="0 0 64 64" aria-hidden="true">{SIMGE.get(h["simge"], SIMGE["bulut"])}</svg>'
                    f'<b>{e(h["sehir"])}</b><span>{e(h["durum"])}</span><strong>{h["en_yuksek"]}° <small>{h["en_dusuk"]}°</small></strong></li>' for h in s["hava"])
-    return f'<section class="hava" aria-labelledby="hava"><h2 id="hava">Bugün gökyüzü</h2><ul>{sira}</ul><p class="kucuk">Gündüz en yüksek, gece en düşük. Veri: <a href="https://open-meteo.com/">Open-Meteo</a></p></section>'
+    k = s.get("hava_kaynagi") or {"ad": "Open-Meteo", "url": "https://open-meteo.com/"}
+    return f'<section class="hava" aria-labelledby="hava"><h2 id="hava">Bugün gökyüzü</h2><ul>{sira}</ul><p class="kucuk">Gündüz en yüksek, gece en düşük. Veri: <a href="{e(k["url"])}">{e(k["ad"])}</a></p></section>'
 
 
 def kelime_kutusu(s):
