@@ -1,10 +1,18 @@
 """Sayfa dizgisi: sayı verisinden HTML üretir. Veriden gelen her metin html.escape'ten geçer."""
 import json
 import re
+from hashlib import md5
 from html import escape as ham
+from pathlib import Path
+from urllib.parse import quote
 
 AYLAR = "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split()
 GUNLER = "Pazartesi Salı Çarşamba Perşembe Cuma Cumartesi Pazar".split()
+
+def surum(ad):
+    """Dosya değişince adresi de değişir; okurun tarayıcısı eski biçimi kullanmaz."""
+    return f"{ad}?v={md5((Path(__file__).parent.parent / 'sablon' / ad).read_bytes()).hexdigest()[:8]}"
+
 
 def e(metin):
     """Okura görünen metin: HTML'den arındırır, kesme işaretini dizgi biçimine çevirir."""
@@ -48,11 +56,11 @@ def govde(baslik, aciklama, kok, icerik, sinif=""):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Grenze+Gotisch:wght@800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap">
-<link rel="stylesheet" href="{kok}stil.css">
+<link rel="stylesheet" href="{kok}{surum("stil.css")}">
 </head>
 <body class="{sinif}">
 {icerik}
-<script src="{kok}betik.js"></script>
+<script src="{kok}{surum("betik.js")}"></script>
 </body>
 </html>
 """
@@ -65,7 +73,7 @@ def kunye_basligi(ust_sol, ust_sag, kok, etiket="h1"):
 </header>"""
 
 
-def foto(h, kok, buyuk=False):
+def foto(h, kok, buyuk=False, hemen=False):
     f = h.get("foto")
     if not f or h.get("kaldirildi"):
         return ""
@@ -73,9 +81,9 @@ def foto(h, kok, buyuk=False):
     adres = f"{kok}foto/{ham(f['dosya'])}"
     kunye = f"{e(f['etiket'])}. "
     if buyuk:
-        kunye += f'Fotoğraf: <a href="{ham(f["sayfa"])}">{e(f["sahip"])}</a>, {e(f["lisans"])}. Baskı dokusu ve hareket sonradan eklendi.'
+        kunye += f'Fotoğraf: <a href="{ham(f["sayfa"])}">{e(f["sahip"])}</a>, {e(f["lisans"])}. Siyah beyaza çevrildi, kontrastı artırıldı, hareket eklendi.'
     return (f'<figure><div class="canli" data-hareket="{ham(json.dumps(f["hareket"]))}" data-kirp="{ham(json.dumps(k))}">'
-            f'<img src="{adres}" alt="{e(f["alt"])}" loading="lazy"></div><figcaption>{kunye}</figcaption></figure>')
+            f'<img src="{adres}" alt="{e(f["alt"])}"{"" if hemen else " loading=lazy"}></div><figcaption>{kunye}</figcaption></figure>')
 
 
 def duzeltme(h):
@@ -93,7 +101,7 @@ def on_haber(h, i, kok, seviye="h2"):
     return f"""<article class="haber b{i % 5}">
 <div class="ust"><p class="bolum">{e(h["bolum"])}</p>
 <{seviye}><a href="#haber-{ham(h["id"])}">{e(h["baslik"])}</a></{seviye}>
-{foto(h, kok)}</div>
+{foto(h, kok, hemen=i < 2)}</div>
 <p class="spot">{e(h["ozet"])}</p>{duzeltme(h)}
 <div class="metin">{metin}</div>
 <a class="devam" href="#haber-{ham(h["id"])}" aria-label="{devam}: {e(h["baslik"])}">{devam}</a>
@@ -125,11 +133,21 @@ def hava_kutusu(s):
     return f'<section class="hava" aria-labelledby="hava"><h2 id="hava">Bugün gökyüzü</h2><ul>{sira}</ul><p class="kucuk">Gündüz en yüksek, gece en düşük. Veri: <a href="https://open-meteo.com/">Open-Meteo</a></p></section>'
 
 
+def kelime_kutusu(s):
+    k = s.get("kelime")
+    if not k:
+        return ""
+    tur = ", ".join(x for x in (k["tur"], k.get("koken")) if x)
+    return f"""<section class="kelime" aria-labelledby="kelime"><h2 id="kelime">Günün kelimesi</h2>
+<p class="soz">{e(k["soz"])}</p><p class="tur">{e(tur)}</p><p>{e(k["anlam"])}</p><p class="ornek">“{e(k["ornek"])}”</p>
+<p class="kucuk">Kaynak: <a href="https://sozluk.gov.tr/?ara={quote(k["soz"])}" rel="noopener">TDK Güncel Türkçe Sözlük</a></p></section>"""
+
+
 def altlik(ay, kok):
     eposta = f' Hata bildirimi: <a href="mailto:{ham(ay["hata_eposta"])}">{ham(ay["hata_eposta"])}</a>.' if ay.get("hata_eposta") else ""
     sayac = f'<script data-goatcounter="https://{ham(ay["goatcounter"])}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>' if ay.get("goatcounter") else ""
     return f"""<footer><p><b>Bu gazete yapay zekâ ile otomatik hazırlanıyor.</b> Her haber en az iki bağımsız kaynaktan derlenir ve özgün cümlelerle yazılır, yayından önce insan denetiminden geçmez. Önemli kararlar için kaynak bağlantılarına bakın.{eposta}</p>
-<p>Fotoğraflar serbest lisanslı arşiv kareleridir. Baskı dokusu, sis, kar ve ışık hareketleri sonradan eklenir.</p>
+<p>Fotoğraflar serbest lisanslı arşiv kareleridir. Siyah beyaza çevrilir, kontrastları artırılır. Sis, kar, su ve ışık hareketleri sonradan eklenir.</p>
 <nav><a href="{kok}arsiv.html">Geçmiş sayılar</a><button type="button" id="hareket" hidden>Hareketi durdur</button></nav></footer>{sayac}"""
 
 
@@ -137,7 +155,7 @@ def sayfa(s, no, ay, yay, komsu, kok):
     h = s["haberler"]
     eski = f'<a href="{kok}sayi/{komsu[0]}/">Önceki sayı</a>' if komsu[0] else f'<a href="{kok}arsiv.html">Geçmiş sayılar</a>'
     yeni = f' <a href="{kok}sayi/{komsu[1]}/">Sonraki sayı</a>' if komsu[1] else ""
-    yan = (on_haber(h[1], 1, kok) if len(h) > 1 else "") + hava_kutusu(s)
+    yan = (on_haber(h[1], 1, kok) if len(h) > 1 else "") + kelime_kutusu(s) + hava_kutusu(s)
     kalan = "".join(on_haber(x, i, kok) for i, x in enumerate(h[2:], 2))
     icerik = f"""{kunye_basligi(f"Sayı {no} · {tarih_yaz(s['tarih'])}", eski + yeni, kok)}
 <p id="gecikme" data-tarih="{s['tarih']}" data-son="{'0' if kok else '1'}" hidden>Bugünkü baskı henüz çıkmadı. Okuduğunuz sayı: {tarih_yaz(s['tarih'])}.</p>

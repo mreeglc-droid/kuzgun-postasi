@@ -27,9 +27,16 @@ Sayıyı yayından önce okuyan bir insan yok. Bir haberin kurala uyduğundan em
 ## Fotoğraf
 - Yalnızca Wikimedia Commons'taki serbest lisanslı fotoğraflar. `indir` komutu lisansı denetler. İndirdiğin dosyayı Read ile aç ve konuya uyduğunu gör.
 - Etikette ne olduğu, yılı ve "Arşiv fotoğrafı" yazar. Eski kare bugünün olayı gibi sunulmaz.
+- Net ve ayrıntısı seçilen kareyi seç. Kısa kenarı 800 pikselin altındaki, bulanık ya da çok karanlık kareyi ancak daha iyisi yoksa kullan.
 - Tanınan bir kişinin portresini, yaralı ya da ölü insan içeren kareyi kullanma. Uygun kare yoksa `"foto": null`.
 - `hareket`: `sis`, `kar`, `isik`, `suzul` (0-1 arası güç) ve `dalga` (suyun başladığı yükseklik, 0 üst, 1 alt). Kar yalnızca kış karesinde kullanılır.
 - `kirp`: [sol, üst, genişlik, yükseklik], 0-1 arası oran.
+
+## Günün kelimesi
+- `"kelime": {"soz": "arife", "tur": "isim", "koken": "Arapça ʿarefe", "anlam": "...", "ornek": "..."}`. `soz`, `tur` ve `koken` TDK Güncel Türkçe Sözlük kaydındaki gibi yazılır; kayıtta köken yoksa `koken` boş kalır.
+- Güne ya da günün haberlerinden birine yakışan, okurun merak edeceği bir Türkçe sözlük kelimesi seç. Önceki sayılarda çıkmış kelimeyi, özel adı, argoyu ve acı bir haberi hafife alan kelimeyi seçme.
+- Anlamı 5-30 kelimeyle kendi cümlenle yaz, sözlükten kopyalama. Sözlükte olmayan köken hikâyesi anlatma.
+- Örnek kısa ve gündelik bir cümle olsun, haber bilgisi taşımasın.
 
 ## Düzeltme
 - Hatalı haberde metni düzelt ve `"duzeltme": {"tarih": "YYYY-AA-GG", "not": "Neyin yanlış olduğu ve doğrusu"}` ekle.

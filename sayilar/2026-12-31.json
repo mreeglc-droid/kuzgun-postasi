@@ -510,5 +510,12 @@
    "en_yuksek": 9,
    "en_dusuk": 4
   }
- ]
+ ],
+ "kelime": {
+  "soz": "arife",
+  "tur": "isim",
+  "koken": "Arapça ʿarefe",
+  "anlam": "Bayram ya da yılbaşı gibi beklenen bir günün hemen öncesi.",
+  "ornek": "Bugün yeni yılın arifesi."
+ }
 }

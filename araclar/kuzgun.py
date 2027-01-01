@@ -4,8 +4,9 @@
   python araclar/kuzgun.py oku yayin "başlık parçası" [...]   Haber metinlerini gecici/metin/ altına indirir
   python araclar/kuzgun.py foto "arama" [...]       Wikimedia Commons'ta serbest lisanslı fotoğraf arar
   python araclar/kuzgun.py kategori "Ad" [...]      Aynı listeyi Commons kategorisinden verir (arama doluysa)
-  python araclar/kuzgun.py indir "File:Ad.jpg" kisa-ad   Fotoğrafı docs/foto/ altına indirir, künyesini basar
+  python araclar/kuzgun.py indir "File:Ad.jpg" kisa-ad [1920]   Fotoğrafı docs/foto/ altına indirir, künyesini basar
   python araclar/kuzgun.py hava 2026-12-31          O günün hava tahminini sayı dosyasına ekler
+  python araclar/kuzgun.py kelime arife [...]       Kelimenin TDK Güncel Türkçe Sözlük kaydını gösterir
   python araclar/kuzgun.py dogrula 2026-12-31       Kuralları denetler; geçmeyen haber varsa 1 ile çıkar
   python araclar/kuzgun.py uret                     Bütün sayıları docs/ altına dizer
 """
@@ -151,8 +152,8 @@ def kategori(*adlar):
     listele(adlar, lambda a: {"generator": "categorymembers", "gcmtitle": "Category:" + a, "gcmtype": "file", "gcmlimit": "40"})
 
 
-def indir(dosya, kisa):
-    f = next(commons(titles=dosya))
+def indir(dosya, kisa, en="1280"):
+    f = next(commons(titles=dosya, iiurlwidth=en))
     if not LISANS.match(f["lisans"]):
         sys.exit(f"Lisans uygun değil: {f['lisans']}")
     hedef = DOCS / "foto" / f"{kisa}.jpg"
@@ -181,6 +182,50 @@ def hava(gun):
     yaz(yol, s)
     for h in s["hava"]:
         print(h)
+
+
+# ---------------------------------------------------------------- günün kelimesi
+def tdk(soz):
+    c = json.loads(getir("https://sozluk.gov.tr/gts?ara=" + urllib.parse.quote(soz)))
+    if not isinstance(c, list):
+        return []
+    return [{"madde": m["madde"], "koken": m.get("lisan") or "",
+             "tur": sorted({o["tam_adi"] for a in m["anlamlarListe"] for o in a.get("ozelliklerListe", [])}),
+             "anlam": [duz(a["anlam"]) for a in m["anlamlarListe"]]} for m in c]
+
+
+def kelime(*sozler):
+    for soz in sozler:
+        print(f"=== {soz}")
+        for m in tdk(soz) or ["TDK sözlüğünde yok"]:
+            print(m)
+
+
+def kelime_denetle(k, gun):
+    if any(not k.get(a) for a in ("soz", "tur", "anlam", "ornek")):
+        return ["soz, tur, anlam ya da ornek eksik"]
+    hatalar = [f"{p.stem} sayısında da çıkmış" for p in SAYILAR.glob("*.json")
+               if p.stem != gun and kelimeler((oku_json(p).get("kelime") or {}).get("soz", "")) == kelimeler(k["soz"])]
+    try:
+        kayit = [m for m in tdk(k["soz"]) if m["madde"] == k["soz"]]
+    except Exception as h:
+        return hatalar + [f"TDK sözlüğüne ulaşılamadı ({h}); kelimeyi çıkar"]
+    if not kayit:
+        return hatalar + ["TDK sözlüğünde bu yazımla yok"]
+    if k["tur"] not in {t for m in kayit for t in m["tur"]}:
+        hatalar.append(f"tür TDK kaydıyla uyuşmuyor: {[m['tur'] for m in kayit]}")
+    if k.get("koken") and k["koken"] not in {m["koken"] for m in kayit}:
+        hatalar.append(f"köken TDK kaydıyla uyuşmuyor: {[m['koken'] for m in kayit]}")
+    a = kelimeler(k["anlam"])
+    if not 5 <= len(a) <= 30:
+        hatalar.append(f"anlam {len(a)} kelime (5-30 olmalı)")
+    sozluk = " " + " ".join(kelimeler(" | ".join(x for m in kayit for x in m["anlam"]))) + " "
+    if any(" " + " ".join(a[i:i + 5]) + " " in sozluk for i in range(len(a) - 4)):
+        hatalar.append("anlam sözlükten kopyalanmış, kendi cümlenle yaz")
+    v = HASSAS.search(" ".join((k["soz"], k["anlam"], k["ornek"])))
+    if v:
+        hatalar.append(f"hassas konu sözcüğü: {v.group(0)}")
+    return hatalar
 
 
 # ---------------------------------------------------------------- denetim
@@ -228,6 +273,8 @@ def dogrula(gun):
                 ekle("fotoğraf dosyası yok")
             if not LISANS.match(f["lisans"]) or not f["sahip"] or not f["alt"]:
                 ekle("fotoğraf künyesi eksik ya da lisans uygun değil")
+    if s.get("kelime"):
+        hatalar += [f"günün kelimesi: {x}" for x in kelime_denetle(s["kelime"], gun)]
     if hatalar:
         print("GEÇMEDİ\n" + "\n".join("- " + x for x in hatalar))
         sys.exit(1)
@@ -269,4 +316,4 @@ if __name__ == "__main__":
     elif a[0] == "oku":
         oku(a[1:])
     else:
-        {"foto": foto, "kategori": kategori, "indir": indir, "hava": hava, "dogrula": dogrula, "uret": uret}[a[0]](*a[1:])
+        {"foto": foto, "kategori": kategori, "indir": indir, "hava": hava, "kelime": kelime, "dogrula": dogrula, "uret": uret}[a[0]](*a[1:])
