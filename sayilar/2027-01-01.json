@@ -1,0 +1,463 @@
+{
+ "tarih": "2027-01-01",
+ "haberler": [
+  {
+   "id": "kuba",
+   "bolum": "Dünya",
+   "yer": "Havana",
+   "baslik": "Küba yeni yıla gergin girdi",
+   "ozet": "Havana'nın merkezine zırhlı araçlar ve uçaksavarlar yerleştirildi. Küba lideri diyalog çağrısı yaptı, Donald Trump ise bütün seçeneklerin masada olduğunu söyledi.",
+   "metin": [
+    "ABD'nin pazartesi günü Havana'daki bir askeri tersaneyi vurmasının ardından Kübalılar yeni yılı tedirginlik içinde karşıladı. AFP muhabirleri, perşembe günü kent merkezindeki Devrim Meydanı'nda zırhlı bir devriye aracı ile uçaksavarlar gördü.",
+    "Devlet Başkanı Miguel Díaz-Canel, iki ülke arasındaki anlaşmazlıkların saygılı, ciddi ve sorumlu bir diyalogla ele alınabileceğini belirtti. 95 yaşındaki eski Devlet Başkanı Raúl Castro da saldırıdan sonraki ilk açıklamasında ülkesinin bütün engelleri aşabileceğini söyledi.",
+    "ABD Başkanı Donald Trump ise bütün seçeneklerin hâlâ masada olduğunu ve Castro ailesinin ülkeden ayrılmasını beklediğini dile getirdi. Trump, uçuşların aksaması nedeniyle adada kalan Amerikalıları çıkarmak için çalıştıklarını da açıkladı. The Guardian'a göre Küba'daki ABD yurttaşlarının sayısının 5 bin ile 12 bin arasında olduğu tahmin ediliyor.",
+    "Washington, vurulan tesisteki insansız hava araçlarının tehdit oluşturduğunu savunuyor. Küba bu iddiayı reddediyor."
+   ],
+   "foto": {
+    "dosya": "havana-malecon.jpg",
+    "alt": "Havana'nın yüksekten görünümü, sahil yolu, binalar ve deniz",
+    "etiket": "Havana, Malecón sahili, 2010. Arşiv fotoğrafı",
+    "sahip": "Hmaglione10",
+    "lisans": "CC BY-SA 4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Hotel_Nacional_y_Malecon_de_La_Habana.jpg",
+    "hareket": {
+     "dalga": 0.35,
+     "sis": 0.3
+    }
+   },
+   "kaynaklar": [
+    {
+     "yayin": "france24",
+     "baslik": "Cuba calls for 'respectful' dialogue with US, deploys anti-aircraft guns in Havana",
+     "url": "https://www.france24.com/en/americas/20261231-cuba-calls-for-respectful-dialogue-with-us-deploys-anti-aircraft-guns-in-havana"
+    },
+    {
+     "yayin": "bbc",
+     "baslik": "US working to get stranded Americans out of Cuba, Trump says",
+     "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o"
+    },
+    {
+     "yayin": "guardian",
+     "baslik": "Trump says US working to get stranded Americans out of Cuba",
+     "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded"
+    }
+   ]
+  },
+  {
+   "id": "iran",
+   "bolum": "Dünya",
+   "yer": "",
+   "baslik": "İran: Savaşa her zamankinden hazırız",
+   "ozet": "İran Dışişleri Bakanı yeni bir saldırıya karşı uyardı. Donald Trump, yakın zamanda planlanan bir operasyon olmadığını söyledi.",
+   "metin": [
+    "İran Dışişleri Bakanı Abbas Arakçi perşembe günü düzenlediği basın toplantısında, silahlı kuvvetlerin her türlü yeni saldırıya karşı hazır olduğunu söyledi. Arakçi, ülkesinin tehdit edilmemesini istedi ve büyük bir ABD operasyonunun savaşı görüşmeyle bitirme çabalarına zarar vereceği uyarısında bulundu.",
+    "Açıklama, ABD basınında Trump yönetiminin yeni saldırı seçeneklerini tartıştığına dair haberlerin çıkmasının ardından geldi. Başkan Donald Trump, Florida'daki Mar-a-Lago yerleşkesinde gazetecilere yakın zamanda planlanan bir şey olmadığını söyledi. Trump, bir saldırı hazırlığı olsa bunu basına anlatmayacağını da belirtti ve Tahran'ı yanlış davranmakla suçladı.",
+    "ABD ile İsrail'in İran'a yönelik ortak saldırısı şubat ayında bir savaş başlatmıştı. Geniş çaplı çatışmalar sona erse de iki taraf zaman zaman birbirini vurmayı sürdürüyor. BBC'nin aktardığına göre Katar Emiri de perşembe günü Trump ile telefonda gerginliğin azaltılmasını ve denizde seyrüsefer serbestliğini görüştü."
+   ],
+   "foto": null,
+   "kaynaklar": [
+    {
+     "yayin": "bbc",
+     "baslik": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+     "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o"
+    },
+    {
+     "yayin": "guardian",
+     "baslik": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+     "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+    },
+    {
+     "yayin": "evrensel",
+     "baslik": "Trump: İran'a yönelik yakın zamanda saldırı planımız yok",
+     "url": "https://www.evrensel.net/haber/6016436/trump-iran-a-yonelik-yakin-zamanda-saldiri-planimiz-yok"
+    }
+   ]
+  },
+  {
+   "id": "ateskes",
+   "bolum": "Dünya",
+   "yer": "",
+   "baslik": "Ateşkeste 700 esir takası",
+   "ozet": "Rusya ile Ukrayna yılbaşı ateşkesinin ilk gününde 350'şer askeri serbest bıraktı. İki taraf da ihlal suçlamasında bulundu.",
+   "metin": [
+    "Rusya ile Ukrayna perşembe günü 350'şer savaş esirini karşılıklı olarak teslim etti. ABD ve Birleşik Arap Emirlikleri'nin arabuluculuğuyla yapılan değişim, savaşın başından bu yana gerçekleşen en büyük takasın son aşaması oldu. Bu hafta serbest kalan esirlerin toplamı 1400'ü buldu.",
+    "Takas, çarşamba gecesi başlayan 48 saatlik yeni yıl ateşkesi sırasında yapıldı. BBC'ye göre ateşkes büyük ölçüde korunuyor gibi görünse de iki taraf birbirini ihlalle suçluyor. Ukrayna ordusu ilk günde üç kişinin öldüğünü, 11 kişinin yaralandığını açıkladı. Rusya Savunma Bakanlığı ise Ukrayna'nın yüzlerce ihlal yaptığını, buna karşın cephe boyunca ateşin yoğunluğunun azaldığını bildirdi.",
+    "Bayram dönemi için üzerinde anlaşılan üç ateşkesin sonuncusu, Ortodoks Noeli nedeniyle ocak ayının ilk haftasında uygulanacak. Ukraynalı yetkili Dmytro Lubinets, 7 Ocak'ta yeni bir takas için ön anlaşma sağlandığını söyledi."
+   ],
+   "foto": null,
+   "kaynaklar": [
+    {
+     "yayin": "bbc",
+     "baslik": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+    },
+    {
+     "yayin": "france24",
+     "baslik": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+     "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire"
+    },
+    {
+     "yayin": "euronews",
+     "baslik": "Rusya ve Ukrayna, yılbaşı ateşkesinde 700 savaş esirini takas etti",
+     "url": "https://tr.euronews.com/video/2027/01/01/rusya-ve-ukrayna-yilbasi-ateskesinde-700-savas-esirini-takas-etti"
+    }
+   ]
+  },
+  {
+   "id": "galata",
+   "bolum": "Türkiye",
+   "yer": "İstanbul",
+   "baslik": "Galata Köprüsü'nde Gazze yürüyüşü",
+   "ozet": "Yılın ilk sabahında düzenlenen Gazze'ye destek yürüyüşüne, düzenleyicilerin duyurusuna göre yaklaşık 670 bin kişi katıldı.",
+   "metin": [
+    "İstanbul'da 2027'nin ilk sabahında Gazze'ye destek için Galata Köprüsü'nde büyük bir buluşma düzenlendi. Etkinlik alanında yapılan duyuruya göre katılımcı sayısı 670 bin dolayındaydı. Yürüyüş, Türkiye Gençlik Vakfı (TÜGVA) öncülüğünde, Millî İrade Platformu ve İnsanlık İttifakı çatısı altında yapıldı.",
+    "Katılımcılar sabah namazının ardından Ayasofya, Sultanahmet, Fatih, Süleymaniye ve Yeni Cami çevresinden köprüye doğru yola çıktı. Kalabalık Türk ve Filistin bayrakları taşıdı, kefiye taktı ve Filistin'e özgürlük sloganları attı. Buluşma programında konuşmalar da yer aldı.",
+    "Adalet Bakanı Akın Gürlek'in de aralarında bulunduğu birçok bakan, milletvekili, belediye başkanı ve sivil toplum temsilcisi etkinlikte yer aldı. Gürlek, mevcut dünya düzeninde hukukun işlemediğini ve mahkeme kararlarının tanınmadığını savundu. Türkiye Gönüllü Teşekküller Vakfı Mütevelli Heyeti Başkanı Bilal Erdoğan da kürsüden Filistin'in yanında olduklarını söyledi."
+   ],
+   "foto": {
+    "dosya": "galata.jpg",
+    "alt": "Galata Köprüsü'nün yanında vapurlar ve arkada Yeni Cami",
+    "etiket": "Galata Köprüsü, 2018. Arşiv fotoğrafı",
+    "sahip": "Ray Swi-hymn from Sijhih-Taipei, Taiwan",
+    "lisans": "CC BY-SA 2.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:20180114_GalataBridge_7404_(39247715005).jpg",
+    "hareket": {
+     "dalga": 0.65,
+     "sis": 0.3
+    }
+   },
+   "kaynaklar": [
+    {
+     "yayin": "bbc",
+     "baslik": "İstanbul'da yılın ilk gününde Gazze'ye destek yürüyüşü düzenlendi",
+     "url": "https://www.bbc.com/turkce/articles/cw4gg70d0x59o"
+    },
+    {
+     "yayin": "trt",
+     "baslik": "Herkes sussa biz susmayız diyen 670 bin kişi yılın ilk gününde Galata Köprüsü'nde",
+     "url": "https://www.trthaber.com/haber/gundem/herkes-sussa-biz-susmayiz-diyen-670-bin-kisi-yilin-ilk-gununde-galata-koprusunde-968734.html"
+    },
+    {
+     "yayin": "hurriyet",
+     "baslik": "'Herkes sussa biz susmayız!' 670 bin kişi yeni yılın ilk sabahında Filistin için Galata’da",
+     "url": "https://www.hurriyet.com.tr/gundem/herkes-sussa-biz-susmayiz-670-bin-kisi-yeni-yilin-ilk-sabahinda-filistin-icin-galatada-43434175"
+    }
+   ],
+   "turkiye_siyaset": true
+  },
+  {
+   "id": "erzurum",
+   "bolum": "Türkiye",
+   "yer": "Erzurum",
+   "baslik": "Erzurum'da otobüs kazası: 23 ölü",
+   "ozet": "Diyarbakır'dan Tiflis'e giden tur otobüsü Tortum yolunda şarampole yuvarlandı. Kazanın nedeni araştırılıyor.",
+   "metin": [
+    "Erzurum'un Tortum ilçesi yakınlarında perşembe sabaha karşı bir tur otobüsü yoldan çıktı ve yaklaşık 50 metre aşağıya yuvarlandı. Kazada 23 kişi hayatını kaybetti. Yetkililerin son bilgilerine dayanan haberlere göre yaralı sayısı 25 ile 26 arasında.",
+    "Otobüs, yeni yıl gezisi için Diyarbakır'dan Gürcistan'ın başkenti Tiflis'e gidiyordu. Araçta 45 yolcu ve üç görevli bulunuyordu. Otobüs gece yarısından sonra, 02.30 dolaylarında Tortum güzergâhında devrildi. Bölgede yoğun kar yağışı etkiliydi ve yol buzluydu. Olay yerine yaklaşık 250 kurtarma görevlisi ile 30 ambulans gönderildi. Karlı yol koşulları ekiplerin ulaşımını güçleştirdi.",
+    "İçişleri Bakanı Mustafa Çiftçi, idari inceleme için mülkiye ve jandarma müfettişlerinden oluşan beş kişilik bir heyet görevlendirildiğini açıkladı. Erzurum Cumhuriyet Başsavcılığı da kazanın nedenini belirlemek üzere trafik, makine ve iş güvenliği alanlarından üç uzmanı bilirkişi olarak atadı."
+   ],
+   "foto": {
+    "dosya": "tortum.jpg",
+    "alt": "Tortum ilçe merkezinde meydan, binalar ve arkada kayalık yamaç",
+    "etiket": "Tortum ilçe merkezi, 2011. Arşiv fotoğrafı",
+    "sahip": "Bertramz",
+    "lisans": "CC BY-SA 3.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Tortum-center.jpg",
+    "hareket": {
+     "isik": 0.3
+    }
+   },
+   "kaynaklar": [
+    {
+     "yayin": "bbc",
+     "baslik": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasında yaralı sürücü için gözaltı kararı",
+     "url": "https://www.bbc.com/turkce/articles/c8kgg2l4k6dxo"
+    },
+    {
+     "yayin": "dw",
+     "baslik": "Erzurum'daki facia: 23 kişinin öldüğü kazada neler biliniyor?",
+     "url": "https://www.dw.com/tr/erzurum-daki-facia-23-kişinin-öldüğü-kazada-neler-biliniyor/a-80323907"
+    },
+    {
+     "yayin": "bbc",
+     "baslik": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+     "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o"
+    }
+   ]
+  },
+  {
+   "id": "kesmir",
+   "bolum": "Dünya",
+   "yer": "Keşmir",
+   "baslik": "Keşmir'de çığ köyü yuttu",
+   "ozet": "Hindistan yönetimindeki Keşmir'de bir köy çığ altında kaldı. Can kaybı için farklı sayılar veriliyor, kurtarma çalışmaları kötü hava altında sürüyor.",
+   "metin": [
+    "Hindistan yönetimindeki Keşmir'in Gurez Vadisi'nde düşen büyük bir çığ, bir köydeki evleri kar altında bıraktı. Yetkililere göre felaket 27 Aralık'ta yaşandı, ancak kesilen iletişim ve ağır hava koşulları nedeniyle haber yetkililere perşembe günü ulaşabildi.",
+    "Can kaybı konusunda sayılar farklı. BBC'ye konuşan yerel yetkililer 40'tan fazla kişinin öldüğünü söylerken, federal hükümette bakan olan Jitendra Singh perşembe günü sayıyı en az 65 olarak açıkladı. Al Jazeera'nin aktardığı ordu açıklamasına göre 26 kişi kayıp, 100'den fazla kişi ise kurtarıldı.",
+    "Asker, hava kuvvetleri, polis ve afet ekipleri çalışmaları birlikte yürütüyor. Yoğun kar ve kapalı yollar işi yavaşlatıyor, helikopterler zaman zaman iniş yapamıyor. Bölge sakinleri yetkilileri yardımda geç kalmakla eleştiriyor. Hindistanlı yetkililer ise koşulların izin verdiği en hızlı biçimde davrandıklarını belirtiyor."
+   ],
+   "foto": {
+    "dosya": "gurez.jpg",
+    "alt": "Gurez Vadisi'nde ahşap bir ev ve arkada çam ormanı",
+    "etiket": "Gurez Vadisi, yaz görünümü, 2022. Arşiv fotoğrafı",
+    "sahip": "Journo Mohsin",
+    "lisans": "CC BY-SA 4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Gurez_Valley_01.jpg",
+    "hareket": {
+     "sis": 0.4
+    }
+   },
+   "kaynaklar": [
+    {
+     "yayin": "bbc",
+     "baslik": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+     "url": "https://www.bbc.co.uk/news/articles/cw0778394981o"
+    },
+    {
+     "yayin": "aljazeera",
+     "baslik": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
+     "url": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche"
+    },
+    {
+     "yayin": "dw",
+     "baslik": "Keşmir'de çığ felaketi, en az 65 can kaybı; köylere ulaşılamıyor",
+     "url": "https://www.dw.com/tr/keşmir-de-çığ-felaketi-en-az-65-can-kaybı-köylere-ulaşılamıyor/a-80326672"
+    }
+   ]
+  },
+  {
+   "id": "kopru",
+   "bolum": "Ekonomi",
+   "yer": "",
+   "baslik": "Köprü ve otoyollara zam",
+   "ozet": "Yeni geçiş ücretleri yılın ilk dakikasından itibaren geçerli. İstanbul'da iki köprüde otomobil geçişi 75 lira oldu.",
+   "metin": [
+    "Köprü ve otoyol geçiş ücretleri 1 Ocak saat 00.00'dan itibaren yükseldi. Euronews'e göre zam oranı, Karayolları Genel Müdürlüğü'nün yönettiği yol ve köprülerde yüzde 27,12 düzeyinde. Özel sektörün işletmesindekilerde ise oran yüzde 10,26.",
+    "İstanbul'da 15 Temmuz Şehitler ve Fatih Sultan Mehmet köprülerinden geçen otomobiller artık 59 lira yerine 75 lira ödeyecek. Aynı köprülerde motosikletlerin ücreti 32 lira olarak belirlendi. Yavuz Sultan Selim Köprüsü'nde otomobil geçişi 110 liradan 125 liraya çıktı.",
+    "Osmangazi ve 1915 Çanakkale köprülerinde birinci sınıf araçlar için tarife 1.170 liradan 1.290 liraya yükseldi. Motosikletliler Osmangazi'de 905 lira, Çanakkale'de ise 325 lira verecek. Otoyollardaki ücretler kullanılan güzergâha ve aracın sınıfına göre değişiyor. Ayrıntılı tarifeler Karayolları Genel Müdürlüğü'nün internet sitesinden görülebiliyor."
+   ],
+   "foto": {
+    "dosya": "bogaz-koprusu.jpg",
+    "alt": "İstanbul Boğazı ve 15 Temmuz Şehitler Köprüsü",
+    "etiket": "15 Temmuz Şehitler Köprüsü, 2025. Arşiv fotoğrafı",
+    "sahip": "Giorgio Galeotti",
+    "lisans": "CC BY-SA 4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:15_July_Martyrs_Bridge_-_Istanbul,_Turkey_-_October_11,_2025_01.jpg",
+    "hareket": {
+     "dalga": 0.8,
+     "sis": 0.3
+    }
+   },
+   "kaynaklar": [
+    {
+     "yayin": "euronews",
+     "baslik": "Otoyol ve köprü geçiş ücretlerine zam: Yeni tarifeler yürürlüğe girdi",
+     "url": "https://tr.euronews.com/2027/01/01/otoyol-ve-kopru-gecis-ucretlerine-zam-yeni-tarifeler-yururluge-girdi"
+    },
+    {
+     "yayin": "sozcu",
+     "baslik": "Otoyol ve köprü geçiş ücretlerine yeni yıl düzenlemesi",
+     "url": "https://www.sozcu.com.tr/otoyol-ve-kopru-gecis-ucretlerine-yeni-yil-duzenlemesi-p395320"
+    }
+   ],
+   "turkiye_siyaset": true
+  },
+  {
+   "id": "kanada",
+   "bolum": "Ekonomi",
+   "yer": "",
+   "baslik": "ABD'den Kanada otomobiline yeni vergi",
+   "ozet": "Donald Trump, Kanada yapımı otomobil ve temel parçalara uygulanan gümrük vergisini yüzde 25'ten yüzde 35'e çıkardı.",
+   "metin": [
+    "ABD Başkanı Donald Trump perşembe günü imzaladığı bildiriyle Kanada'dan gelen binek araçlara uygulanan gümrük vergisini yüzde 25'ten yüzde 35'e yükseltti. Aynı oran temel otomobil parçaları için de geçerli olacak. Artışın yaklaşık bir hafta içinde yürürlüğe girmesi bekleniyor.",
+    "Beyaz Saray, adımın Kanada'nın ABD otomotiv sanayisini hedef alan misillemelerine yanıt olduğunu savundu. Kanada Başbakanı Mark Carney ise vergilerin hiçbir haklı gerekçesi olmadığını, ABD-Meksika-Kanada ticaret anlaşmasını ihlal ettiğini söyledi. Carney, Kanadalı çalışanları ve şirketleri korumak için gerekli adımları atacaklarını belirtti.",
+    "Trump daha önce oranı yüzde 50'ye çıkarmakla tehdit etmişti. The Guardian'a göre Kanada'daki fabrikalarından ABD'ye araç satan Toyota ve Honda, karardan en çok etkilenebilecek şirketler arasında. Trump perşembe günü iki ülkenin büyük olasılıkla bir anlaşmaya varacağını da söyledi."
+   ],
+   "foto": {
+    "dosya": "ambassador.jpg",
+    "alt": "Detroit Nehri üzerindeki Ambassador Köprüsü",
+    "etiket": "ABD ile Kanada arasındaki Ambassador Köprüsü, 2025. Arşiv fotoğrafı",
+    "sahip": "Antony-22",
+    "lisans": "CC BY-SA 4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Ambassador_Bridge_2025a.jpg",
+    "hareket": {
+     "isik": 0.3
+    }
+   },
+   "kaynaklar": [
+    {
+     "yayin": "bbc",
+     "baslik": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o"
+    },
+    {
+     "yayin": "guardian",
+     "baslik": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+     "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+    },
+    {
+     "yayin": "trt",
+     "baslik": "Kanada Başbakanı Carney, ABD'nin gümrük vergisi artışının hiçbir haklı gerekçesi olmadığını belirtti",
+     "url": "https://www.trthaber.com/haber/dunya/kanada-basbakani-carney-abdnin-gumruk-vergisi-artisinin-hicbir-hakli-gerekcesi-olmadigini-belirtti-968735.html"
+    }
+   ]
+  },
+  {
+   "id": "cin-otomobil",
+   "bolum": "Ekonomi",
+   "yer": "",
+   "baslik": "Pekin'den karşılık uyarısı",
+   "ozet": "ABD, Çin bağlantılı otomobillerin satışını en az 2042'ye kadar yasakladı. Çin karşı önlem alacağını açıkladı.",
+   "metin": [
+    "Çin, ABD'nin Çin yapımı ve Çin bağlantılı otomobilleri pazarına kapatan yeni yasasına karşı önlem alacağını duyurdu. Ticaret Bakanlığı sözcüsü cuma günü yasayı tek taraflı ve korumacı bir adım olarak niteledi, Dünya Ticaret Örgütü kurallarının ağır biçimde çiğnendiğini savundu. Alınacak önlemlerin ayrıntısı açıklanmadı.",
+    "Donald Trump'ın çarşamba günü imzaladığı yasa, bu araçların ithalatını, üretimini ve satışını en az 15 yıl boyunca yasaklıyor. Düzenleme, Çin bağlantılı bazı araç teknolojilerini de kapsıyor. Kongre tasarıyı aralık ayında iki partinin geniş desteğiyle kabul etmişti.",
+    "Yasayı savunanlar, Amerikan şirketlerinin devlet desteği alan ucuz Çinli rakiplerle eşit koşullarda yarışamayacağını öne sürüyor. Eleştirenler ise düşük fiyatlı elektrikli araçların pazar dışında kalacağına dikkat çekiyor. Pekin'deki Dışişleri Bakanlığı da perşembe günü yasaya karşı çıkmıştı. Yüksek gümrük vergileri nedeniyle Çin'den gelen otomobiller ABD'de zaten neredeyse satılamıyordu."
+   ],
+   "foto": {
+    "dosya": "oto-gemi.jpg",
+    "alt": "Römorkörler eşliğinde limana giren otomobil taşıma gemisi",
+    "etiket": "Fremantle Limanı'nda otomobil gemisi, Avustralya, 2016. Arşiv fotoğrafı",
+    "sahip": "Bahnfrend",
+    "lisans": "CC BY-SA 4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:G_Poseidon,_Fremantle,_2016_(07).jpg",
+    "hareket": {
+     "dalga": 0.62
+    }
+   },
+   "kaynaklar": [
+    {
+     "yayin": "france24",
+     "baslik": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales",
+     "url": "https://www.france24.com/en/asia-pacific/20270101-beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales"
+    },
+    {
+     "yayin": "guardian",
+     "baslik": "Trump signs bill banning Chinese car sales in US until at least 2042",
+     "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+    },
+    {
+     "yayin": "dw",
+     "baslik": "Trump, Çin otomobillerinin ABD'ye ithalatını yasakladı",
+     "url": "https://www.dw.com/tr/trump-çin-otomobillerinin-abd-ye-ithalatını-yasakladı/a-80325255"
+    }
+   ]
+  },
+  {
+   "id": "lng",
+   "bolum": "Ekonomi",
+   "yer": "",
+   "baslik": "AB'de Rus LNG yasağı",
+   "ozet": "Avrupa Birliği'nin Rusya'dan sıvılaştırılmış doğal gaz alımına getirdiği yasak, uzun vadeli sözleşmeleri de kapsayarak 1 Ocak'ta tamamlandı.",
+   "metin": [
+    "Avrupa Birliği'nin Rusya'dan sıvılaştırılmış doğal gaz (LNG) ithalatına koyduğu yasak 1 Ocak'ta bütünüyle uygulanmaya başladı. Kısa vadeli sözleşmelerle yapılan alımlar nisan 2026'da durdurulmuştu. Şimdi uzun vadeli anlaşmalar kapsamındaki sevkiyatlar da sona eriyor.",
+    "Rus LNG'si, birliğin toplam LNG ithalatında hâlâ dikkate değer bir paya sahipti. Euronews'in aktardığı S&P analizine göre bu oran 2023 başından beri ortalama yüzde 13 dolayındaydı. Anadolu Ajansı'na konuşan uzman Wael Hamed Abdel Moati ise payı yüzde 13 ile 15 arasında gösterdi ve kaybın kışın piyasayı sıkıştırabileceğini söyledi.",
+    "Yasak Rusya'nın gaz satışını tümüyle bitirmiyor. Moskova LNG'yi birlik dışındaki ülkelere göndermeyi sürdürebilecek, uzmanlar Asya pazarlarına yönelmesini bekliyor. Boru hattıyla gelen Rus gazı ise ayrı bir takvimle, 2027 sonbaharında kesilecek. Bu süre özellikle Macaristan ve Slovakya'yı ilgilendiriyor."
+   ],
+   "foto": {
+    "dosya": "lng-gemi.jpg",
+    "alt": "Küresel tanklı yeşil bir LNG tankeri limanda",
+    "etiket": "Tenerife'de bir LNG tankeri, 2026. Arşiv fotoğrafı",
+    "sahip": "CARLOS TEIXIDOR CADENAS",
+    "lisans": "CC BY 4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Buque_gasero_%22LNG_AKWA_IBOM%22._Compa%C3%B1%C3%ADa_NLNG._Tenerife,_Espa%C3%B1a._Spain.jpg",
+    "hareket": {
+     "dalga": 0.72
+    }
+   },
+   "kaynaklar": [
+    {
+     "yayin": "euronews",
+     "baslik": "AB'nin Rusya'dan LNG ithalatına yönelik yasağı yürürlüğe girdi",
+     "url": "https://tr.euronews.com/2027/01/01/abnin-rusyadan-lng-ithalatina-yonelik-yasagi-yururluge-girdi"
+    },
+    {
+     "yayin": "aa",
+     "baslik": "AB'nin Rus LNG'si yasağı küresel gaz ticaretinde rotaları değiştiriyor",
+     "url": "https://www.aa.com.tr/tr/dunya/abnin-rus-lngsi-yasagi-kuresel-gaz-ticaretinde-rotalari-degistiriyor/4177732"
+    }
+   ]
+  },
+  {
+   "id": "kaliforniya",
+   "bolum": "Dünya",
+   "yer": "Los Angeles",
+   "baslik": "Güller Geçidi ilk kez yağmura yenildi",
+   "ozet": "Kaliforniya'daki fırtına, Pasadena'nın ünlü yeni yıl geçit törenini 137 yıllık tarihinde ilk kez hava koşulları nedeniyle erteletti.",
+   "metin": [
+    "Kaliforniya'yı etkisi altına alan güçlü fırtına yeni yıl kutlamalarını aksattı. Pasadena'da her 1 Ocak'ta düzenlenen ve çiçeklerle süslü dev araçlarıyla tanınan Güller Geçidi, 137 yıllık geçmişinde ilk kez hava yüzünden ertelendi. Düzenleyiciler töreni 2 Ocak'a aldı.",
+    "ABD Ulusal Hava Servisi, Los Angeles yakınlarındaki Altadena'yı perşembe günü bir hortumun vurduğunu doğruladı. Yağışlar evleri ve işyerlerini su altında bıraktı, bazı yolların kapanmasına ve tahliyelere yol açtı. Los Angeles başta olmak üzere birkaç kent yılbaşı etkinliklerini iptal etti. San Luis Obispo bölgesinde tarihi bir iskelenin yaklaşık 9 metrelik bölümü denize çöktü.",
+    "Yetkililer Los Angeles ve Ventura ilçelerinin bazı kesimleri için nadiren kullandıkları en yüksek düzeyde ani sel uyarısı yayımladı. Yakın zamanda orman yangını yaşanan yamaçlarda çamur akıntısı riski de bulunuyor. Sierra Nevada dağlarında ise kar yağışı sürüyor."
+   ],
+   "foto": {
+    "dosya": "gul-gecidi.jpg",
+    "alt": "Güller Geçidi'nde bayraklı atlılar ve izleyiciler",
+    "etiket": "Güller Geçidi, Pasadena, 2019. Arşiv fotoğrafı",
+    "sahip": "Forest Service Photography",
+    "lisans": "Public domain",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:Rose_Parade_2019_(20190128-FS-RoseParade-JF-001).jpg",
+    "hareket": {
+     "isik": 0.3
+    }
+   },
+   "kaynaklar": [
+    {
+     "yayin": "bbc",
+     "baslik": "California's Rose Parade postponed for first time ever over relentless storm",
+     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo"
+    },
+    {
+     "yayin": "france24",
+     "baslik": "Floods, mudslides and a tornado: New Year's storms cause chaos across California",
+     "url": "https://www.france24.com/en/americas/20261231-floods-mudslides-and-a-tornado-new-year-s-storms-cause-chaos-across-california"
+    },
+    {
+     "yayin": "bbc",
+     "baslik": "Tornado hits LA as powerful storm upends California New Year celebrations",
+     "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o"
+    }
+   ]
+  },
+  {
+   "id": "wembanyama",
+   "bolum": "Spor",
+   "yer": "",
+   "baslik": "Wembanyama'dan Spurs rekoru",
+   "ozet": "Victor Wembanyama, Charlotte karşısında 31 sayı atarak George Gervin'in kulüp serisi rekorunu geçti. Spurs üst üste yedinci kez kazandı.",
+   "metin": [
+    "San Antonio Spurs, NBA'de perşembe günü deplasmanda Charlotte Hornets'ı 115-93 yendi. Takımın Fransız yıldızı Victor Wembanyama 31 sayı kaydetti ve dört blok yaptı. Ribaunt sayısı Al Jazeera'de 14, Cumhuriyet'te ise 13 olarak yer aldı.",
+    "22 yaşındaki oyuncu bu maçla art arda 19. kez en az 25 sayıya ulaştı. Böylece kulübün efsanelerinden George Gervin'e ait seriyi geride bıraktı. Wembanyama rekordan gurur duyduğunu ve daha fazlasını hedeflediğini söyledi. Başantrenör Mitch Johnson da genç oyuncunun oyun bilgisinin gelişmeyi sürdürdüğünü belirtti.",
+    "Karşılaşmanın büyük bölümü başa baş geçti ve üstünlük 21 kez el değiştirdi. Spurs üçüncü çeyreğin sonunda yakaladığı 14-2'lik seriyle farkı açtı. Stephon Castle 28 sayı ve 14 asistle oynadı. Batı Konferansı lideri Spurs, 30 galibiyet ve 6 yenilgiyle ligin en iyi derecesine sahip. Takım kulüp tarihinde ilk kez yeni yıla girmeden 30 galibiyete ulaştı."
+   ],
+   "foto": {
+    "dosya": "pota.jpg",
+    "alt": "Fileden geçen basketbol topu",
+    "etiket": "Berlin'de bir lig maçından, 2026. Arşiv fotoğrafı",
+    "sahip": "Sandro Halank, Wikimedia Commons",
+    "lisans": "CC BY-SA 4.0",
+    "sayfa": "https://commons.wikimedia.org/wiki/File:2026-10-03_ALBA_Berlin_gegen_Bamberg_Baskets_(Basketball-Bundesliga_2026-27)_by_Sandro_Halank%E2%80%93055.jpg",
+    "hareket": {
+     "isik": 0.3
+    }
+   },
+   "kaynaklar": [
+    {
+     "yayin": "aljazeera",
+     "baslik": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
+     "url": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball"
+    },
+    {
+     "yayin": "cumhuriyet",
+     "baslik": "Charlotte Hornets'ı mağlup etti: San Antonio Spurs'ten üst üste 7. galibiyet",
+     "url": "https://www.cumhuriyet.com.tr/spor/charlotte-hornets-i-maglup-etti-san-antonio-spurs-ten-ust-uste-7-galibiyet-2569762"
+    }
+   ]
+  }
+ ],
+ "kelime": {
+  "soz": "takvim",
+  "tur": "isim",
+  "koken": "Arapça taḳvīm",
+  "anlam": "Günleri ve ayları sırasıyla gösteren, tarih bakmaya yarayan çizelge ya da küçük defter.",
+  "ornek": "Mutfaktaki duvara yeni yılın takvimini astık."
+ }
+}
